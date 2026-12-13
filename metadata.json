@@ -1,0 +1,8 @@
+{
+  "name": "Motion Lab",
+  "description": "Interactive motion design catalogue, live scrubable component workshops, spring physics lab, and self-contained HTML/CSS block studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

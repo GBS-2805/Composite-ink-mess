@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motion Lab</string>
+    <string name="app_tagline">Inspo</string>
+    <string name="nav_catalogue">Catalogue</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_spring_lab">Spring Lab</string>
+    <string name="search_placeholder">Search 350+ blocks, curves, hooks…</string>
+    <string name="stage_hint_swipe">Swipe 1:1 stage →</string>
+    <string name="export_bundle_title">Export Block Bundle</string>
+    <string name="export_saved_toast">Saved to Downloads</string>
+    <string name="export_failed_toast">Could not write to Downloads</string>
+    <string name="copied_toast">Copied to clipboard</string>
+    <string name="filter_all_brands">All</string>
+    <string name="filter_live_demos">Live Demos</string>
+    <string name="empty_catalogue_title">No matching blocks</string>
+    <string name="empty_catalogue_subtitle">Clear filters or try another motion keyword.</string>
+    <string name="workshop_add_studio">Add to Studio</string>
+    <string name="workshop_added_toast">Added to Studio Board</string>
+    <string name="studio_title">Studio Board</string>
+    <string name="studio_add_block">Add Block</string>
+    <string name="studio_empty_title">Studio Board is empty</string>
+    <string name="studio_empty_subtitle">Add any block from the picker or Catalogue to inspect 1:1 widths, edit tokens, and export.</string>
+    <string name="spring_lab_title">Spring Physics Lab</string>
+    <string name="spring_lab_subtitle">Semi-implicit Euler damped harmonic solver · 600 Hz</string>
+    <string name="toggle_theme_cd">Toggle dark and light theme</string>
+    <string name="back_cd">Navigate back</string>
+</resources>
